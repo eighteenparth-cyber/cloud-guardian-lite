@@ -1,0 +1,28 @@
+{
+  "eventVersion": "1.08",
+  "eventTime": "2026-11-30T10:15:00Z",
+  "eventSource": "s3.amazonaws.com",
+  "eventName": "PutBucketPolicy",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "192.0.2.10",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "dev-engineer",
+    "arn": "arn:aws:iam::123456789012:user/dev-engineer"
+  },
+  "requestParameters": {
+    "bucketName": "demo-company-data",
+    "bucketPolicy": {
+      "Version": "2012-10-17",
+      "Statement": [
+        {
+          "Sid": "PublicReadGetObject",
+          "Effect": "Allow",
+          "Principal": "*",
+          "Action": "s3:GetObject",
+          "Resource": "arn:aws:s3:::demo-company-data/*"
+        }
+      ]
+    }
+  }
+}

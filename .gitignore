@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest & coverage artifacts
+.pytest_cache/
+.coverage
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

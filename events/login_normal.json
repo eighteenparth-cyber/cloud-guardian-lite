@@ -1,0 +1,19 @@
+{
+  "eventVersion": "1.08",
+  "eventTime": "2026-11-30T11:15:00Z",
+  "eventSource": "signin.amazonaws.com",
+  "eventName": "ConsoleLogin",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "192.0.2.10",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "charlie",
+    "arn": "arn:aws:iam::123456789012:user/charlie"
+  },
+  "responseElements": {
+    "ConsoleLogin": "Success"
+  },
+  "additionalEventData": {
+    "MFAUsed": "Yes"
+  }
+}
